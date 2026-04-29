@@ -1,0 +1,86 @@
+body {
+  font-family: Arial;
+  background: #f5f5f5;
+  padding: 20px;
+}
+
+.card {
+  background: white;
+  border-radius: 12px;
+  padding: 15px;
+  margin-bottom: 15px;
+}
+
+.option {
+  display: block;
+  padding: 8px;
+  border: 1px solid #ddd;
+  margin: 5px 0;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.option.selected {
+  background: #cce5ff;
+}
+
+.truefalse-box {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border: 1px solid #ddd;
+  padding: 10px;
+  border-radius: 10px;
+  margin-bottom: 8px;
+  background: #fafafa;
+}
+
+.truefalse-statement {
+  flex: 1;
+  padding-right: 16px;
+  font-size: 0.98rem;
+}
+
+.truefalse-options {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.truefalse-options label {
+  display: inline-flex;
+  gap: 6px;
+  align-items: center;
+  padding: 6px 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  cursor: pointer;
+  background: #fff;
+}
+
+.truefalse-options input[type="radio"] {
+  accent-color: #2563eb;
+}
+
+.correct {
+  background: #d4edda;
+}
+
+.wrong {
+  background: #f8d7da;
+}
+
+#ketqua {
+  display: none;
+  padding: 14px 20px;
+  border: 2px solid #2563eb;
+  border-radius: 14px;
+  background: #eef4ff;
+  color: #1f3c88;
+  font-size: 1.1rem;
+  margin-top: 16px;
+}
+
+#ketqua.score-box {
+  display: inline-block;
+}
